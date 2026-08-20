@@ -1,0 +1,5 @@
+A=int(input("Enter the first number:"))
+B=int(input("Enter the second number:"))
+C=int(input("Enter the third number:"))
+sum=(A+B+C)
+print("the sum of the three numbers:",sum)
